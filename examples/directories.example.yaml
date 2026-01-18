@@ -1,0 +1,34 @@
+# Directory/Aggregator Sites
+# Sites that list opportunities from multiple organizations
+# Copy to data/directories.yaml and customize
+
+residency_databases:
+  - name: "TransArtists"
+    url: "https://www.transartists.org"
+    focus: "residencies worldwide"
+
+  - name: "Res Artis"
+    url: "https://resartis.org"
+    focus: "residency network"
+
+  - name: "Wooloo"
+    url: "https://wooloo.org"
+    focus: "artist residencies"
+
+opportunity_aggregators:
+  - name: "e-flux"
+    url: "https://www.e-flux.com/announcements/"
+    focus: "art announcements, jobs, opportunities"
+
+  - name: "On The Move"
+    url: "https://on-the-move.org"
+    focus: "cultural mobility funding"
+
+open_call_platforms:
+  - name: "CaFE (Call for Entry)"
+    url: "https://www.callforentry.org"
+    focus: "open calls for visual arts"
+
+  - name: "Submittable"
+    url: "https://submittable.com"
+    focus: "submission management platform"

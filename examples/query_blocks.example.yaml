@@ -1,0 +1,93 @@
+# Search Query Building Blocks
+# Used by generate_queries.py to create varied search queries
+# Copy to data/query_blocks.yaml and customize
+
+keywords:
+  core:
+    - "AI art"
+    - "generative art"
+    - "new media art"
+    - "digital art"
+    - "computational art"
+    - "interactive art"
+    - "media art"
+
+  expanded:
+    - "machine learning art"
+    - "creative coding"
+    - "algorithmic art"
+    - "data visualization"
+    - "immersive art"
+    - "VR art"
+    - "AR art"
+
+locations:
+  europe:
+    - "Berlin"
+    - "London"
+    - "Amsterdam"
+    - "Paris"
+    - "Vienna"
+    - "Barcelona"
+
+  north_america:
+    - "New York"
+    - "Los Angeles"
+    - "San Francisco"
+    - "Toronto"
+    - "Montreal"
+
+  asia:
+    - "Tokyo"
+    - "Seoul"
+    - "Singapore"
+    - "Hong Kong"
+    - "Beijing"
+
+  middle_east:
+    - "Dubai"
+    - "Abu Dhabi"
+    - "Sharjah"
+    - "Doha"
+
+timing:
+  months:
+    - "January 2026"
+    - "February 2026"
+    - "March 2026"
+    # ... add more months
+
+  seasons:
+    - "spring 2026"
+    - "summer 2026"
+    - "fall 2026"
+    - "winter 2026"
+
+  quarters:
+    - "Q1 2026"
+    - "Q2 2026"
+
+types:
+  residencies:
+    - "artist residency"
+    - "artist-in-residence"
+    - "studio program"
+    - "research residency"
+
+  grants:
+    - "artist grant"
+    - "art funding"
+    - "fellowship"
+    - "commission"
+
+  festivals:
+    - "art festival"
+    - "media festival"
+    - "digital festival"
+    - "technology festival"
+
+platforms:
+  - "site:e-flux.com"
+  - "site:transartists.org"
+  - "site:resartis.org"
+  - "site:on-the-move.org"

@@ -1,0 +1,48 @@
+# Verified Direct Sources
+# Organizations that offer opportunities directly
+# Copy to data/verified_sources.yaml and customize
+
+festivals:
+  - name: "Ars Electronica"
+    url: "https://ars.electronica.art"
+    location: "Linz, Austria"
+    type: "festival"
+    focus: ["media art", "technology", "society"]
+
+  - name: "transmediale"
+    url: "https://transmediale.de"
+    location: "Berlin, Germany"
+    type: "festival"
+    focus: ["digital culture", "media art"]
+
+  - name: "MUTEK"
+    url: "https://mutek.org"
+    location: "Montreal, Canada"
+    type: "festival"
+    focus: ["electronic music", "digital creativity"]
+
+institutions:
+  usa:
+    - name: "NEW INC"
+      url: "https://www.newinc.org"
+      location: "New York, USA"
+      type: "incubator"
+
+  europe:
+    - name: "ZKM"
+      url: "https://zkm.de"
+      location: "Karlsruhe, Germany"
+      type: "museum"
+
+residencies:
+  - name: "Eyebeam"
+    url: "https://eyebeam.org"
+    location: "New York, USA"
+    type: "residency"
+    focus: ["art", "technology"]
+
+grants:
+  - name: "Creative Capital"
+    url: "https://creative-capital.org"
+    location: "USA"
+    type: "grant"

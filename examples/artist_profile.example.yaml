@@ -1,0 +1,38 @@
+# Artist Profile Configuration
+# Copy to data/artist_profile.yaml and customize
+
+name: "Your Name"
+focus:
+  - "new media art"
+  - "generative art"
+  - "AI-driven installations"
+
+credentials:
+  exhibitions:
+    - "Gallery Name, Year"
+    - "Museum Name, Year"
+  awards:
+    - "Award Name, Year"
+  education:
+    - "Degree, Institution, Year"
+
+themes:
+  - "machine intelligence"
+  - "cultural memory"
+  - "digital identity"
+
+keywords:
+  - "digital art"
+  - "computational"
+  - "interactive"
+  - "generative"
+
+preferred_locations:
+  - "Europe"
+  - "North America"
+  - "Asia"
+
+budget_range:
+  min: 0
+  max: 50000
+  currency: "USD"
